@@ -4,7 +4,7 @@
 <img src="https://img.shields.io/badge/INSURANCE-RISK%20ANALYSIS-FF69B4?style=for-the-badge&labelColor=FFC0CB" />
 <img src="https://img.shields.io/badge/DATA-ANALYTICS-DB7093?style=for-the-badge" />
 </p>
-
+<img src="https://github.com/komalkadam2109/Insurance-risk-analysis/blob/02c10860e1502e6aa02298308310fdc1ec977094/DashBoard%20SS.png" alt="Image Description" width="600">
 <h3 align="center">
 💗 Turning Raw Data into Meaningful Insights 💗
 </h3>
