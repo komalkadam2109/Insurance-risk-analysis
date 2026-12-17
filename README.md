@@ -124,3 +124,4 @@ Your Name
 <p align="center">
 ⭐ Don't forget to star this repository if you like it!
 </p>
+https://github.com/komalkadam2109/Insurance-risk-analysis/blob/81badd1729a4329f10f4cd3bf3965e87fec83de5/DashBoard%20SS.png
